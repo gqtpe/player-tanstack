@@ -1,3 +1,6 @@
+import {useEffect} from "react";
+
+const POPUP_SOURCE = import.meta.env.VITE_OAUTH_POPUP_SOURCE
 
 export function Callback() {
 
@@ -12,7 +15,8 @@ export function Callback() {
     }, [])
     return (
         <div>
-           Oauth Callback Page
+            Success!!
+            you will be redirect after ..{3}
         </div>
     )
 }
